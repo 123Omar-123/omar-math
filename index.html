@@ -73,6 +73,9 @@ html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert}
   .track:not(:last-child){border-bottom:1px solid var(--line)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.choices{display:flex;flex-wrap:wrap;gap:12px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.alt:hover{background:var(--line)}
 </style>
 </head>
 <body>
@@ -177,8 +180,18 @@ html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert}
 <section class="cta">
   <div class="wrap">
     <h2><span data-l="en">Start with one conversation</span><span data-l="ar">ابدأ بمحادثة واحدة</span></h2>
-    <p><span data-l="en">Send me a message with the student's level and goal, and I will reply with a plan.</span><span data-l="ar">أرسل لي مستوى الطالب وهدفه، وسأرد عليك بخطة.</span></p>
-    <a class="btn" href="https://wa.me/963941421845">WhatsApp</a>
+    <p><span data-l="en">Choose the way that suits you. Tell me the student's level and goal, and I will reply with a plan.</span><span data-l="ar">اختر الطريقة التي تناسبك. أخبرني بمستوى الطالب وهدفه، وسأرد عليك بخطة.</span></p>
+    <div class="choices">
+      <a class="btn" href="https://wa.me/963941421845?text=Hello%20Omar%2C%20I%20would%20like%20to%20book%20a%20free%20intro%20call.">
+        <span data-l="en">Free intro call</span><span data-l="ar">مكالمة تعارف مجانية</span>
+      </a>
+      <a class="btn alt" href="https://wa.me/963941421845">
+        <span data-l="en">WhatsApp message</span><span data-l="ar">رسالة واتساب</span>
+      </a>
+      <a class="btn alt" href="mailto:omaraljbc@gmail.com?subject=Maths%20lessons">
+        <span data-l="en">Email</span><span data-l="ar">إيميل</span>
+      </a>
+    </div>
     <p class="contact">
       <a href="mailto:omaraljbc@gmail.com">omaraljbc@gmail.com</a><br>
       <a href="https://www.instagram.com/math_with_tomar" target="_blank" rel="noopener">Instagram: @math_with_tomar</a><br>
