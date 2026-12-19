@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omar Al-Jark | Online Maths Tutor</title>
+<meta name="description" content="One-to-one online maths lessons in English and Arabic: SAT, IGCSE and school maths.">
+<style>
+:root{
+  --paper:#F5F7FA; --grid:#DCE4EC; --ink:#1B2433; --muted:#5A6678;
+  --teal:#0F766E; --teal-dark:#0B5A54; --mark:#FFE27A; --card:#FFFFFF; --line:#C9D3DE;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#141B26; --grid:#1F2A39; --ink:#EDF1F6; --muted:#A3AFBF; --teal:#3CC7B7; --teal-dark:#7FE0D3; --mark:#6B5A12; --card:#1A2332; --line:#2C3A4D;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+html[dir=rtl] body{font-family:Tahoma,"Segoe UI",system-ui,sans-serif;line-height:1.9}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+a{color:var(--teal-dark)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{font-weight:700;font-size:1.05rem}
+.lang{background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 14px;font:inherit;font-size:.9rem;cursor:pointer}
+
+.hero{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding-top:36px;padding-bottom:64px}
+h1{font:700 clamp(2.2rem,6vw,3.6rem)/1.1 Georgia,"Times New Roman",serif;margin:0 0 18px;letter-spacing:-.01em}
+html[dir=rtl] h1{font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.35;letter-spacing:0}
+.hl{background:linear-gradient(transparent 58%,var(--mark) 58%)}
+.lead{color:var(--muted);max-width:34em;margin:0 0 26px}
+.btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;padding:13px 24px;border-radius:8px;font-weight:600}
+@media (prefers-color-scheme:dark){.btn{color:#0B1A18}}
+.btn:hover{background:var(--teal-dark)}
+.plot{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.plot text{fill:var(--muted);font:12px Georgia,serif}
+
+section{padding:56px 0}
+h2{font:700 1.7rem/1.25 Georgia,serif;margin:0 0 22px}
+html[dir=rtl] h2{font-family:Tahoma,"Segoe UI",sans-serif}
+.tracks{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden}
+.track{padding:22px}
+.track:nth-child(odd){border-inline-end:1px solid var(--line)}
+.track:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.track h3{margin:0 0 6px;font-size:1.1rem}
+.track p{margin:0;color:var(--muted);font-size:.97rem}
+
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:700}
+.steps b{display:block}
+.steps span{color:var(--muted)}
+
+.cta{background:var(--card);border-top:1px solid var(--line)}
+.cta p{color:var(--muted);max-width:36em}
+footer{padding:26px 0;color:var(--muted);font-size:.9rem;text-align:center}
+
+.about{max-width:36em;margin:0;color:var(--muted)}
+.facts{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid var(--line)}
+.facts li{padding:12px 0;border-bottom:1px solid var(--line)}
+.contact{margin-top:20px}
+[data-l]{display:none}
+html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert}
+
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  .tracks{grid-template-columns:1fr}
+  .track:nth-child(odd){border-inline-end:0}
+  .track:not(:last-child){border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap" style="display:block;padding:0 20px">
+    <header>
+      <div class="brand">Omar Al-Jark</div>
+      <button class="lang" id="toggle" type="button" aria-label="Switch language"><span data-l="en">العربية</span><span data-l="ar">English</span></button>
+    </header>
+  </div>
+  <div class="wrap">
+    <div>
+      <h1>
+        <span data-l="en">Maths that <span class="hl">finally makes sense.</span></span>
+        <span data-l="ar">رياضيات <span class="hl">تُفهم أخيرًا.</span></span>
+      </h1>
+      <p class="lead">
+        <span data-l="en">One-to-one online lessons in English or Arabic, for SAT, IGCSE and school maths from primary to university.</span>
+        <span data-l="ar">دروس فردية أونلاين بالعربية أو الإنجليزية، لاختبارَي SAT وIGCSE ولرياضيات المدرسة من الابتدائي إلى الجامعة.</span>
+      </p>
+      <a class="btn" href="https://wa.me/963941421845?text=Hello%20Omar%2C%20I%20would%20like%20a%20free%20intro%20call.">
+        <span data-l="en">Book a free intro call</span><span data-l="ar">احجز مكالمة تعارف مجانية</span>
+      </a>
+    </div>
+    <svg class="plot" viewBox="0 0 320 240" role="img" aria-label="Graph of a parabola with its vertex marked">
+      <path d="M20 120H300M160 20V220" stroke="var(--line)" stroke-width="1.5"/>
+      <path d="M70 40 Q160 330 250 40" fill="none" stroke="var(--teal)" stroke-width="3"/>
+      <circle cx="160" cy="185" r="6" fill="var(--ink)"/>
+      <text x="172" y="205">vertex</text>
+      <text x="262" y="114">x</text>
+      <text x="168" y="34">y</text>
+    </svg>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2><span data-l="en">What I teach</span><span data-l="ar">ماذا أدرّس</span></h2>
+    <div class="tracks">
+      <div class="track">
+        <h3>SAT Math</h3>
+        <p><span data-l="en">Targeted practice on the question types that cost the most points.</span><span data-l="ar">تدريب مركّز على أنواع الأسئلة التي تضيّع أكثر الدرجات.</span></p>
+      </div>
+      <div class="track">
+        <h3>IGCSE Maths</h3>
+        <p><span data-l="en">Core topics, exam technique and past-paper practice.</span><span data-l="ar">المواضيع الأساسية وأسلوب الامتحان وحل الأوراق السابقة.</span></p>
+      </div>
+      <div class="track">
+        <h3><span data-l="en">School maths</span><span data-l="ar">رياضيات المدرسة</span></h3>
+        <p><span data-l="en">From primary to final year, explained clearly in Arabic or English.</span><span data-l="ar">من الابتدائي حتى الثانوي، بشرح واضح بالعربية أو الإنجليزية.</span></p>
+      </div>
+      <div class="track">
+        <h3><span data-l="en">University maths</span><span data-l="ar">رياضيات جامعية</span></h3>
+        <p><span data-l="en">Help with university-level maths courses.</span><span data-l="ar">مساعدة في مقررات الرياضيات الجامعية.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2><span data-l="en">About my lessons</span><span data-l="ar">عن دروسي</span></h2>
+    <p class="about"><span data-l="en">I have taught maths for 7 years, at every level from primary school to university, in Arabic and English.</span><span data-l="ar">أدرّس الرياضيات منذ 7 سنوات، بكل المستويات من الابتدائي إلى الجامعة، بالعربية والإنجليزية.</span></p>
+    <ul class="facts">
+      <li><span data-l="en">60-minute lessons, one to one, online</span><span data-l="ar">حصص فردية أونلاين، مدة الحصة 60 دقيقة</span></li>
+      <li><span data-l="en">Available every day after 12:00 (Damascus time)</span><span data-l="ar">متاح كل أيام الأسبوع بعد الساعة 12 ظهرًا بتوقيت دمشق</span></li>
+      <li><span data-l="en">Free intro call</span><span data-l="ar">مكالمة تعارف مجانية</span></li>
+      <li><span data-l="en">Rates: contact me</span><span data-l="ar">السعر: عند التواصل</span></li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2><span data-l="en">How it works</span><span data-l="ar">كيف نبدأ</span></h2>
+    <ol class="steps">
+      <li><div>
+        <b><span data-l="en">Free intro call</span><span data-l="ar">مكالمة تعارف مجانية</span></b>
+        <span><span data-l="en">Tell me the goal and the exam date.</span><span data-l="ar">أخبرني بهدفك وموعد الامتحان.</span></span>
+      </div></li>
+      <li><div>
+        <b><span data-l="en">Level check</span><span data-l="ar">تقييم المستوى</span></b>
+        <span><span data-l="en">A short set of questions shows exactly where to start.</span><span data-l="ar">أسئلة قصيرة تبيّن من أين نبدأ بالضبط.</span></span>
+      </div></li>
+      <li><div>
+        <b><span data-l="en">Weekly lessons</span><span data-l="ar">دروس أسبوعية</span></b>
+        <span><span data-l="en">Live online, with practice problems between sessions.</span><span data-l="ar">مباشرة أونلاين، مع تمارين بين الجلسات.</span></span>
+      </div></li>
+      <li><div>
+        <b><span data-l="en">Progress updates</span><span data-l="ar">متابعة التقدم</span></b>
+        <span><span data-l="en">You see what improved and what is next.</span><span data-l="ar">ترى ما تحسّن وما الخطوة التالية.</span></span>
+      </div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2><span data-l="en">Start with one conversation</span><span data-l="ar">ابدأ بمحادثة واحدة</span></h2>
+    <p><span data-l="en">Send me a message with the student's level and goal, and I will reply with a plan.</span><span data-l="ar">أرسل لي مستوى الطالب وهدفه، وسأرد عليك بخطة.</span></p>
+    <a class="btn" href="https://wa.me/963941421845">WhatsApp</a>
+    <p class="contact">
+      <a href="mailto:omaraljbc@gmail.com">omaraljbc@gmail.com</a><br>
+      <a href="https://www.instagram.com/math_with_tomar" target="_blank" rel="noopener">Instagram: @math_with_tomar</a><br>
+      <span dir="ltr">+963 941 421 845</span>
+    </p>
+  </div>
+</section>
+
+<footer>© 2026 Omar Al-Jark</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  document.getElementById('toggle').addEventListener('click',function(){
+    var ar=root.lang==='en';
+    root.lang=ar?'ar':'en';
+    root.dir=ar?'rtl':'ltr';
+  });
+})();
+</script>
+</body>
+</html>
