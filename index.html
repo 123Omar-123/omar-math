@@ -42,8 +42,9 @@ h2{font:700 1.7rem/1.25 Georgia,serif;margin:0 0 22px}
 html[dir=rtl] h2{font-family:Tahoma,"Segoe UI",sans-serif}
 .tracks{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line);border-radius:10px;background:var(--card);overflow:hidden}
 .track{padding:22px}
+.track{border-bottom:1px solid var(--line)}
 .track:nth-child(odd){border-inline-end:1px solid var(--line)}
-.track:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.track:last-child{border-bottom:0;border-inline-end:0;grid-column:1/-1}
 .track h3{margin:0 0 6px;font-size:1.1rem}
 .track p{margin:0;color:var(--muted);font-size:.97rem}
 
@@ -90,8 +91,8 @@ html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert}
         <span data-l="ar">رياضيات <span class="hl">تُفهم أخيرًا.</span></span>
       </h1>
       <p class="lead">
-        <span data-l="en">One-to-one online lessons in English or Arabic, for SAT, IGCSE and school maths from primary to university.</span>
-        <span data-l="ar">دروس فردية أونلاين بالعربية أو الإنجليزية، لاختبارَي SAT وIGCSE ولرياضيات المدرسة من الابتدائي إلى الجامعة.</span>
+        <span data-l="en">One-to-one online lessons in English or Arabic, for SAT, IGCSE, the baccalaureate and school maths from primary to university.</span>
+        <span data-l="ar">دروس فردية أونلاين بالعربية أو الإنجليزية، لاختبارَي SAT وIGCSE وللبكالوريا ولرياضيات المدرسة من الابتدائي إلى الجامعة.</span>
       </p>
       <a class="btn" href="https://wa.me/963941421845?text=Hello%20Omar%2C%20I%20would%20like%20a%20free%20intro%20call.">
         <span data-l="en">Book a free intro call</span><span data-l="ar">احجز مكالمة تعارف مجانية</span>
@@ -127,6 +128,10 @@ html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:revert}
       <div class="track">
         <h3><span data-l="en">University maths</span><span data-l="ar">رياضيات جامعية</span></h3>
         <p><span data-l="en">Help with university-level maths courses.</span><span data-l="ar">مساعدة في مقررات الرياضيات الجامعية.</span></p>
+      </div>
+      <div class="track">
+        <h3><span data-l="en">Baccalaureate maths</span><span data-l="ar">رياضيات البكالوريا</span></h3>
+        <p><span data-l="en">Exam preparation in Arabic: limits, functions and problem solving.</span><span data-l="ar">التحضير لامتحان البكالوريا بالعربية: النهايات والتوابع وحل المسائل.</span></p>
       </div>
     </div>
   </div>
